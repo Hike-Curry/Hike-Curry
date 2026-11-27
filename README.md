@@ -1,16 +1,19 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Hike-Curry 👋</h1>
 
-<!--
-**Hike-Curry/Hike-Curry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Interested in remote sensing, vision-language learning, and image segmentation.
+</p>
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I explore how natural-language descriptions can help identify objects in remote sensing images. I am especially interested in referring image segmentation, where the model must distinguish the described target from similar nearby objects and produce an accurate mask.
+
+## Featured project
+
+### [CoRE-Net](https://github.com/Hike-Curry/CoRENet)
+
+**Region Matching and Prior-Guided Contour Refinement for Referring Remote Sensing Image Segmentation**
+
+CoRE-Net matches candidate regions against a full text description and uses a target prior to guide contour refinement. The repository includes the implementation, framework figures, and instructions for training and evaluation on RefSegRS and RRSIS-D.
+
+→ [Explore the project](https://github.com/Hike-Curry/CoRENet)
