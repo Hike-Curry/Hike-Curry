@@ -1,19 +1,23 @@
-<h1 align="center">Hi, I'm Hike-Curry 👋</h1>
+<h1 align="center">Hi, I'm Zhang Nan (张楠) 👋</h1>
 
 <p align="center">
-  Interested in remote sensing, vision-language learning, and image segmentation.
+  Undergraduate in Intelligent Science and Technology at Xidian University · 2024–2028
 </p>
 
 ## About me
 
-I explore how natural-language descriptions can help identify objects in remote sensing images. I am especially interested in referring image segmentation, where the model must distinguish the described target from similar nearby objects and produce an accurate mask.
+My interests include embodied AI, multi-agent systems, and 3D vision. I am interested in how intelligent agents use vision and language to understand their surroundings, plan tasks, and work together. My current research focuses on language-guided segmentation of remote sensing images.
 
-## Featured project
+## Research and projects
 
-### [CoRE-Net](https://github.com/Hike-Curry/CoRENet)
+- **[CoRE-Net](https://github.com/Hike-Curry/CoRENet)** — *Region Matching and Prior-Guided Contour Refinement for Referring Remote Sensing Image Segmentation.* I designed and implemented the model in PyTorch and worked on training, ablation studies, and visualization using RefSegRS and RRSIS-D. The repository includes the code, framework figures, and setup instructions.
+- **Referring segmentation research (2025–present)** — I lead a National Undergraduate Innovation and Entrepreneurship Training Program project exploring vision-language alignment, semantic and detail feature fusion, and model evaluation for remote sensing image segmentation.
 
-**Region Matching and Prior-Guided Contour Refinement for Referring Remote Sensing Image Segmentation**
+## Skills
 
-CoRE-Net matches candidate regions against a full text description and uses a target prior to guide contour refinement. The repository includes the implementation, framework figures, and instructions for training and evaluation on RefSegRS and RRSIS-D.
+Python · C · PyTorch · Model training and evaluation
 
-→ [Explore the project](https://github.com/Hike-Curry/CoRENet)
+## Selected recognition
+
+- Shaanxi Provincial First Prize, China Undergraduate Mathematical Contest in Modeling (2025)
+- Outstanding Student, Xidian University (2024–2025)
