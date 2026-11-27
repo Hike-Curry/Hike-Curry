@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Zhang Nan (张楠) 👋</h1>
+<h1 align="center">Hi, I'm Zhang Nan 👋</h1>
 
 <p align="center">
   Undergraduate in Intelligent Science and Technology at Xidian University · 2024–2028
