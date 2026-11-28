@@ -1,12 +1,12 @@
 <h1 align="center">Hi, I'm Zhang Nan 👋</h1>
 
 <p align="center">
-  Undergraduate in Intelligent Science and Technology at Xidian University · 2024–2028
+ I am curently pursuing the B.S. degree in intelligence science and technology from Xidian University, Xi'an, China.
 </p>
 
 ## About me
 
-My interests include embodied AI, multi-agent systems, and 3D vision. I am interested in how intelligent agents use vision and language to understand their surroundings, plan tasks, and work together. My current research focuses on language-guided segmentation of remote sensing images.
+My interests include computer vision, embodied AI, multi-agent systems, and 3D vision. 
 
 ## Research and projects
 
